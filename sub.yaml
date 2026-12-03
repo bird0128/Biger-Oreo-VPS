@@ -31,11 +31,175 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
+# 将本文件内容粘贴到订阅文件的 proxies: 节点列表下方（替换原有的 proxy-groups 和 rules）
+
+sniffer:
+  enable: true
+  parse-pure-ip: true
+  sniff:
+    HTTP:
+      ports: [80, 8080-8880]
+      override-destination: true
+    TLS:
+      ports: [443, 8443]
+    QUIC:
+      ports: [443, 8443]
+  skip-domain:
+    - "Mijia Cloud"
+    - "+.push.apple.com"
+
+dns:
+  enable: true
+  ipv6: true
+  listen: 0.0.0.0:1053
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  fake-ip-range6: fdfe:dcba:9876::1/64
+  fake-ip-filter-mode: blacklist
+  fake-ip-filter:
+    - "geosite:private"
+    - "geosite:cn"
+    - "+.lan"
+    - "+.local"
+    - "+.arpa"
+    - "time.*.com"
+    - "ntp.*.com"
+    - "+.msftconnecttest.com"
+    - "+.msftncsi.com"
+    - "localhost.ptlogin2.qq.com"
+  respect-rules: true
+  default-nameserver:
+    - 223.5.5.5
+    - 119.29.29.29
+  proxy-server-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  direct-nameserver:
+    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query
+  nameserver:
+    - https://dns.google/dns-query#🚀 节点选择
+    - https://cloudflare-dns.com/dns-query#🚀 节点选择
+  nameserver-policy:
+    "geosite:private,cn":
+      - https://dns.alidns.com/dns-query#DIRECT
+      - https://doh.pub/dns-query#DIRECT
+
 proxy-groups:
-  - name: "Biger-Oreo"
+  - name: "🚀 节点选择"
+    type: select
+    include-all: true
+    proxies:
+      - "⚡ 自动选择"
+      - DIRECT
+
+  - name: "⚡ 自动选择"
+    type: url-test
+    include-all: true
+    url: "https://www.gstatic.com/generate_204"
+    interval: 300
+    tolerance: 50
+
+  - name: "🤖 AI / Antigravity"
+    type: select
+    include-all: true
+    proxies:
+      - "🚀 节点选择"
+      - "⚡ 自动选择"
+
+  - name: "📺 YouTube"
+    type: select
+    include-all: true
+    proxies:
+      - "🚀 节点选择"
+      - "⚡ 自动选择"
+      - DIRECT
+
+  - name: "🐙 GitHub"
+    type: select
+    include-all: true
+    proxies:
+      - "🚀 节点选择"
+      - "⚡ 自动选择"
+      - DIRECT
+
+  - name: "🎮 Steam / 游戏"
+    type: select
+    include-all: true
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "⚡ 自动选择"
+
+  - name: "🪟 微软服务"
+    type: select
+    include-all: true
+    proxies:
+      - DIRECT
+      - "🚀 节点选择"
+      - "⚡ 自动选择"
+
+  - name: "🛑 广告拦截"
     type: select
     proxies:
-      - "US-45.77.120.135"
-      - "US-154.29.152.118"
+      - REJECT
+      - DIRECT
+
+  - name: "🐟 漏网之鱼"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "⚡ 自动选择"
+      - DIRECT
+
 rules:
-  - MATCH,DIRECT
+  # 本地与局域网直连
+  - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+  - IP-CIDR6,::1/128,DIRECT,no-resolve
+  - DOMAIN-SUFFIX,localhost,DIRECT
+  - GEOSITE,private,DIRECT
+  - GEOIP,private,DIRECT,no-resolve
+
+  # 去广告
+  - GEOSITE,category-ads-all,🛑 广告拦截
+
+  # Antigravity & Gemini 进程强制走代理（Windows 生效，手机端自动忽略无副作用）
+  - PROCESS-NAME,Antigravity.exe,🤖 AI / Antigravity
+  - PROCESS-NAME,language_server.exe,🤖 AI / Antigravity
+  - PROCESS-NAME,language_server_windows_x64.exe,🤖 AI / Antigravity
+  - PROCESS-NAME,agy.exe,🤖 AI / Antigravity
+  - PROCESS-NAME,gemini.exe,🤖 AI / Antigravity
+
+  # Gemini / Antigravity / AI 服务域名
+  - DOMAIN-SUFFIX,antigravity.google,🤖 AI / Antigravity
+  - DOMAIN-KEYWORD,antigravity,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,gemini.google.com,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,aistudio.google.com,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,ai.google.dev,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,deepmind.com,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,deepmind.google,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,geller-pa.googleapis.com,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,🤖 AI / Antigravity
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.sandbox.googleapis.com,🤖 AI / Antigravity
+  - GEOSITE,category-ai-!cn,🤖 AI / Antigravity
+
+  # YouTube / Google / GitHub
+  - GEOSITE,youtube,📺 YouTube
+  - GEOSITE,google,🤖 AI / Antigravity
+  - GEOSITE,github,🐙 GitHub
+
+  # Steam 与微软服务（国内部分直连）
+  - GEOSITE,steam@cn,DIRECT
+  - GEOSITE,steam,🎮 Steam / 游戏
+  - GEOSITE,microsoft@cn,DIRECT
+  - GEOSITE,microsoft,🪟 微软服务
+
+  # 苹果中国区与国内流量直连
+  - GEOSITE,apple-cn,DIRECT
+  - GEOSITE,cn,DIRECT
+  - GEOIP,cn,DIRECT,no-resolve
+
+  # 白名单兜底
+  - MATCH,🐟 漏网之鱼
