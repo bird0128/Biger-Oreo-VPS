@@ -31,11 +31,28 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
+  - name: "US-154.29.158.3"
+    type: vless
+    server: 154.29.158.3
+    port: 443
+    uuid: 6bd67dfd-67b7-4607-8252-a4e7e1e4fdf6
+    tls: true
+    servername: aws.amazon.com
+    client-fingerprint: chrome
+    ip-version: ipv4
+    network: tcp
+    reality-opts:
+      public-key: PswVRe7t_DKDc5uRNCLfBoakUigxHlJW8307IRUGwVY
+      short-id: "c0c37f5b"
+      support-x25519mlkem768: true
+    flow: xtls-rprx-vision
+    udp: true
 proxy-groups:
   - name: "Biger-Oreo"
     type: select
     proxies:
       - "US-45.77.120.135"
       - "US-154.29.152.118"
+      - "US-154.29.158.3"
 rules:
   - MATCH,DIRECT
