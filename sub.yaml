@@ -49,11 +49,13 @@ proxies:
     udp: true
   - name: "US-38.150.35.161-HY2"
     type: hysteria2
-    server: 38.150.35.161
+    server: hy2.biger.top
     port: 443
     password: 9052971f2e3331f60c92213a
-    sni: www.bing.com
-    skip-cert-verify: true
+    sni: hy2.biger.top
+    skip-cert-verify: false
+    up: "30 Mbps"
+    down: "100 Mbps"
     udp: true
 proxy-groups:
   - name: "Biger-Oreo"
