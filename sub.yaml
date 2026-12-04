@@ -47,6 +47,14 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
+  - name: "US-38.150.35.161-HY2"
+    type: hysteria2
+    server: 38.150.35.161
+    port: 443
+    password: 9052971f2e3331f60c92213a
+    sni: www.bing.com
+    skip-cert-verify: true
+    udp: true
 proxy-groups:
   - name: "Biger-Oreo"
     type: select
@@ -54,5 +62,6 @@ proxy-groups:
       - "US-45.77.120.135"
       - "US-154.29.152.118"
       - "US-38.150.35.161"
+      - "US-38.150.35.161-HY2"
 rules:
   - MATCH,DIRECT
