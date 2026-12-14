@@ -1,5 +1,5 @@
 proxies:
-  - name: "US-154.29.152.118"
+  - name: "Lisa-154.29.152.118"
     type: vless
     server: 154.29.152.118
     port: 443
@@ -15,7 +15,7 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
-  - name: "US-38.150.35.161"
+  - name: "Lisa-38.150.35.161"
     type: vless
     server: 38.150.35.161
     port: 443
@@ -31,7 +31,7 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
-  - name: "US-38.150.35.161-HY2"
+  - name: "Lisa-38-HY2"
     type: hysteria2
     server: hy2.biger.top
     port: 443
@@ -41,7 +41,7 @@ proxies:
     up: "30 Mbps"
     down: "100 Mbps"
     udp: true
-  - name: "US-149.28.65.41"
+  - name: "Vultr-149.28.65.41"
     type: vless
     server: 149.28.65.41
     port: 443
@@ -57,7 +57,7 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
-  - name: "US-149.28.65.41-HY2"
+  - name: "Vultr-149-HY2"
     type: hysteria2
     server: hy3.biger.top
     port: 443
@@ -67,14 +67,31 @@ proxies:
     up: "30 Mbps"
     down: "100 Mbps"
     udp: true
+  - name: "Vultr-Lisa-Chain"
+    type: vless
+    server: 149.28.65.41
+    port: 8443
+    uuid: de4304af-7228-4aae-8f2a-69a2b53219b9
+    tls: true
+    servername: aws.amazon.com
+    client-fingerprint: chrome
+    ip-version: ipv4
+    network: tcp
+    reality-opts:
+      public-key: NkRPMszQ29iWJDfQSiCrwPyQUNA053f1OJtbB0Rd73w
+      short-id: "4dccb7dc816e9cd9"
+      support-x25519mlkem768: true
+    flow: xtls-rprx-vision
+    udp: true
 proxy-groups:
   - name: "Biger-Oreo"
     type: select
     proxies:
-      - "US-154.29.152.118"
-      - "US-38.150.35.161"
-      - "US-38.150.35.161-HY2"
-      - "US-149.28.65.41"
-      - "US-149.28.65.41-HY2"
+      - "Lisa-154.29.152.118"
+      - "Lisa-38.150.35.161"
+      - "Lisa-38-HY2"
+      - "Vultr-149.28.65.41"
+      - "Vultr-149-HY2"
+      - "Vultr-Lisa-Chain"
 rules:
   - MATCH,DIRECT
