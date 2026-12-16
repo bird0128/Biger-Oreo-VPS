@@ -115,6 +115,22 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
+  - name: "Vultr-KR-158.247.219.92"
+    type: vless
+    server: 158.247.219.92
+    port: 443
+    uuid: 4c592c5a-8d68-43be-9b11-4a712e5c4fc4
+    tls: true
+    servername: aws.amazon.com
+    client-fingerprint: chrome
+    ip-version: ipv4
+    network: tcp
+    reality-opts:
+      public-key: HV31H-KgIYokR9BbsIl7VP--7Hc85MFpdX3cRfjAJwU
+      short-id: "5aad388d"
+      support-x25519mlkem768: true
+    flow: xtls-rprx-vision
+    udp: true
 proxy-groups:
   - name: "Biger-Oreo"
     type: select
@@ -125,7 +141,8 @@ proxy-groups:
       - "Vultr-149.28.65.41"
       - "Vultr-149-HY2"
       - "Vultr-Lisa-Chain"
-      - "Vultr-SG-149.28.143.252"
       - "Vultr-JP-45.76.104.255"
+      - "Vultr-SG-149.28.143.252"
+      - "Vultr-KR-158.247.219.92"
 rules:
   - MATCH,DIRECT
