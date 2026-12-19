@@ -31,7 +31,7 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
-  - name: "Lisa-38-HY2"
+  - name: "Lisa-216-HY2"
     type: hysteria2
     server: hy2.biger.top
     port: 443
@@ -241,7 +241,7 @@ proxy-groups:
     proxies:
       - "Lisa-154.29.152.118"
       - "Lisa-216.36.109.128"
-      - "Lisa-38-HY2"
+      - "Lisa-216-HY2"
       - "Vultr-149.28.65.41"
       - "Vultr-149-HY2"
       - "Vultr-Lisa-Chain"
