@@ -15,9 +15,9 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
-  - name: "Lisa-38.84.202.108"
+  - name: "Lisa-216.36.109.128"
     type: vless
-    server: 38.84.202.108
+    server: 216.36.109.128
     port: 443
     uuid: 6bd67dfd-67b7-4607-8252-a4e7e1e4fdf6
     tls: true
@@ -240,7 +240,7 @@ proxy-groups:
     type: select
     proxies:
       - "Lisa-154.29.152.118"
-      - "Lisa-38.84.202.108"
+      - "Lisa-216.36.109.128"
       - "Lisa-38-HY2"
       - "Vultr-149.28.65.41"
       - "Vultr-149-HY2"
