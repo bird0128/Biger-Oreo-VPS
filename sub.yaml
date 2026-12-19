@@ -131,6 +131,110 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
+  - name: Enzonic-EU-Reality (free 100GB/mo)
+    type: vless
+    server: eu1.px.enzonic.com
+    port: 21400
+    uuid: 80627065-dff7-4c68-8704-436afe26c160
+    network: tcp
+    udp: true
+    tls: true
+    flow: xtls-rprx-vision
+    servername: www.microsoft.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: h-GjgBS3iMXu4EIXedXB2k3IW3xaLcciEKjq3Wg5_kQ
+      short-id: 9d1a9ad0863f50b6
+  - name: Enzonic-EU-HY2 (free 100GB/mo)
+    type: hysteria2
+    server: eu1.px.enzonic.com
+    port: 21401
+    password: 5H3rfo6opxUtxsuWmnB92VcC
+    up: 45 Mbps
+    down: 45 Mbps
+    obfs: salamander
+    obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
+    sni: eu1.px.enzonic.com
+    alpn:
+    - h3
+  - name: Enzonic-EU-Trojan (free 100GB/mo)
+    type: trojan
+    server: eu1.px.enzonic.com
+    port: 21402
+    password: 5H3rfo6opxUtxsuWmnB92VcC
+    udp: true
+    sni: eu1.px.enzonic.com
+    alpn:
+    - h2
+    - http/1.1
+  - name: Enzonic-EU-WS (free 100GB/mo)
+    type: vless
+    server: eu1.px.enzonic.com
+    port: 21404
+    uuid: 80627065-dff7-4c68-8704-436afe26c160
+    network: ws
+    udp: true
+    tls: true
+    servername: eu1.px.enzonic.com
+    alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+      headers:
+        Host: eu1.px.enzonic.com
+  - name: Enzonic-NA-Reality (free 100GB/mo)
+    type: vless
+    server: na1.px.enzonic.com
+    port: 21400
+    uuid: 80627065-dff7-4c68-8704-436afe26c160
+    network: tcp
+    udp: true
+    tls: true
+    flow: xtls-rprx-vision
+    servername: www.microsoft.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: bYnM9XbrRXFi6VTzVBHXywF-IxE68GmecriVGhh_VyY
+      short-id: aa1b230b99a5d079
+  - name: Enzonic-NA-HY2 (free 100GB/mo)
+    type: hysteria2
+    server: na1.px.enzonic.com
+    port: 21401
+    password: 5H3rfo6opxUtxsuWmnB92VcC
+    up: 45 Mbps
+    down: 45 Mbps
+    obfs: salamander
+    obfs-password: QnAi7LsZPUmK5b3awMQTUp2r
+    sni: na1.px.enzonic.com
+    alpn:
+    - h3
+  - name: Enzonic-NA-Trojan (free 100GB/mo)
+    type: trojan
+    server: na1.px.enzonic.com
+    port: 21402
+    password: 5H3rfo6opxUtxsuWmnB92VcC
+    udp: true
+    sni: na1.px.enzonic.com
+    alpn:
+    - h2
+    - http/1.1
+  - name: Enzonic-NA-WS (free 100GB/mo)
+    type: vless
+    server: na1.px.enzonic.com
+    port: 21404
+    uuid: 80627065-dff7-4c68-8704-436afe26c160
+    network: ws
+    udp: true
+    tls: true
+    servername: na1.px.enzonic.com
+    alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    ws-opts:
+      path: /ws
+      headers:
+        Host: na1.px.enzonic.com
 proxy-groups:
   - name: "Biger-Oreo"
     type: select
@@ -144,5 +248,13 @@ proxy-groups:
       - "Vultr-SG-149.28.143.252"
       - "Vultr-KR-158.247.219.92"
       - "Vultr-JP-45.76.97.73"
+      - "Enzonic-EU-Reality (free 100GB/mo)"
+      - "Enzonic-EU-HY2 (free 100GB/mo)"
+      - "Enzonic-EU-Trojan (free 100GB/mo)"
+      - "Enzonic-EU-WS (free 100GB/mo)"
+      - "Enzonic-NA-Reality (free 100GB/mo)"
+      - "Enzonic-NA-HY2 (free 100GB/mo)"
+      - "Enzonic-NA-Trojan (free 100GB/mo)"
+      - "Enzonic-NA-WS (free 100GB/mo)"
 rules:
-  - MATCH,DIRECT
+  - MATCH,Biger-Oreo
