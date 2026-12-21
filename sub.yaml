@@ -3,7 +3,7 @@ proxies:
     type: vless
     server: 154.29.152.118
     port: 443
-    uuid: 9c1801ac-6d91-4081-90f5-434b559b29e2
+    uuid: e2010beb-d1ae-4e9b-9b74-59442016200c
     tls: true
     servername: aws.amazon.com
     client-fingerprint: chrome
