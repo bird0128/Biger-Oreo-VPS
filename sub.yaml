@@ -86,8 +86,8 @@ proxies:
   - name: "Lisa-Vultr-Chain"
     type: vless
     server: 216.36.109.128
-    port: 8444
-    uuid: 020b528a-6146-450e-85a7-9890fee00382
+    port: 443
+    uuid: cda642bb-3488-481e-8123-b464f40aabad
     tls: true
     servername: aws.amazon.com
     client-fingerprint: chrome
