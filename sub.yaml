@@ -83,6 +83,22 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
+  - name: "Lisa-Vultr-Chain"
+    type: vless
+    server: 216.36.109.128
+    port: 8444
+    uuid: 020b528a-6146-450e-85a7-9890fee00382
+    tls: true
+    servername: aws.amazon.com
+    client-fingerprint: chrome
+    ip-version: ipv4
+    network: tcp
+    reality-opts:
+      public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
+      short-id: "c0c37f5b"
+      support-x25519mlkem768: true
+    flow: xtls-rprx-vision
+    udp: true
   - name: "Vultr-SG-149.28.143.252"
     type: vless
     server: 149.28.143.252
@@ -245,6 +261,7 @@ proxy-groups:
       - "Vultr-149.28.65.41"
       - "Vultr-149-HY2"
       - "Vultr-Lisa-Chain"
+      - "Lisa-Vultr-Chain"
       - "Vultr-SG-149.28.143.252"
       - "Vultr-KR-158.247.219.92"
       - "Vultr-JP-45.76.97.73"
