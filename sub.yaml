@@ -15,22 +15,6 @@ proxies:
       support-x25519mlkem768: true
     flow: xtls-rprx-vision
     udp: true
-  - name: "Lisa-154.29.152.118"
-    type: vless
-    server: 154.29.152.118
-    port: 443
-    uuid: e2010beb-d1ae-4e9b-9b74-59442016200c
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: 6P2vdbRpIy_PM9rx_-y6OVpzvBj1InYHTQA974yE0mo
-      short-id: "8bbfa40b"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
   - name: "Lisa-216.36.109.128"
     type: vless
     server: 216.36.109.128
@@ -256,7 +240,6 @@ proxy-groups:
     type: select
     proxies:
       - "Lisa-Vultr-Chain"
-      - "Lisa-154.29.152.118"
       - "Lisa-216.36.109.128"
       - "Lisa-216-HY2"
       - "Vultr-149.28.65.41"
