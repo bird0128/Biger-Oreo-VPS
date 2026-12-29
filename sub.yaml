@@ -1,5 +1,21 @@
 proxies:
-- name: Lisa-216.36.109.128
+- name: Lisa-IPRoyal-Chain
+  type: vless
+  server: 216.36.109.128
+  port: 8445
+  uuid: 075eade6-501b-4fd9-b1ee-4b58653cc152
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  ip-version: ipv4
+  network: tcp
+  reality-opts:
+    public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
+    short-id: c0c37f5b
+    support-x25519mlkem768: true
+  flow: xtls-rprx-vision
+  udp: true
+- name: Lisa-216
   type: vless
   server: 216.36.109.128
   port: 443
@@ -133,7 +149,8 @@ proxy-groups:
 - name: Biger-Oreo
   type: select
   proxies:
-  - Lisa-216.36.109.128
+  - Lisa-IPRoyal-Chain
+  - Lisa-216
   - Lisa-216-HY2
   - Enzonic-EU-Reality (free 100GB/mo)
   - Enzonic-EU-HY2 (free 100GB/mo)
