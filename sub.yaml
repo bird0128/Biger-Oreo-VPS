@@ -1,305 +1,147 @@
 proxies:
-  - name: "Lisa-Vultr-Chain"
-    type: vless
-    server: 216.36.109.128
-    port: 443
-    uuid: cda642bb-3488-481e-8123-b464f40aabad
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
-      short-id: "c0c37f5b"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: "Lisa-216.36.109.128"
-    type: vless
-    server: 216.36.109.128
-    port: 443
-    uuid: 6bd67dfd-67b7-4607-8252-a4e7e1e4fdf6
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
-      short-id: "c0c37f5b"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: "Lisa-216-HY2"
-    type: hysteria2
-    server: hy2.biger.top
-    port: 443
-    password: 9052971f2e3331f60c92213a
-    sni: hy2.biger.top
-    skip-cert-verify: false
-    up: "30 Mbps"
-    down: "100 Mbps"
-    udp: true
-  - name: "Vultr-149.28.65.41"
-    type: vless
-    server: 149.28.65.41
-    port: 443
-    uuid: 073415d9-8e88-48c1-86cc-99a80d4bb2c1
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: q6I6CFnAs4EPjh4t9C_hEcApX2hRsxP752aY4Z3sijg
-      short-id: "32265725"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: "Vultr-149-HY2"
-    type: hysteria2
-    server: hy3.biger.top
-    port: 443
-    password: 5f0874ce30fd12237a34545d
-    sni: hy3.biger.top
-    skip-cert-verify: false
-    up: "30 Mbps"
-    down: "100 Mbps"
-    udp: true
-  - name: "Vultr-Lisa-Chain"
-    type: vless
-    server: 149.28.65.41
-    port: 8443
-    uuid: de4304af-7228-4aae-8f2a-69a2b53219b9
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: NkRPMszQ29iWJDfQSiCrwPyQUNA053f1OJtbB0Rd73w
-      short-id: "4dccb7dc816e9cd9"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: "Vultr-SG-149.28.143.252"
-    type: vless
-    server: 149.28.143.252
-    port: 443
-    uuid: 716756b0-448d-4d50-9324-d7d5e8308efa
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: isS2Bz4L67QUDPBl72yhS4pqqxtZ7sxD-HERJBSuLmc
-      short-id: "b756ff87"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: "Vultr-KR-158.247.219.92"
-    type: vless
-    server: 158.247.219.92
-    port: 443
-    uuid: 4c592c5a-8d68-43be-9b11-4a712e5c4fc4
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: HV31H-KgIYokR9BbsIl7VP--7Hc85MFpdX3cRfjAJwU
-      short-id: "5aad388d"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: "Vultr-JP-45.76.97.73"
-    type: vless
-    server: 45.76.97.73
-    port: 443
-    uuid: 0e864a3a-f931-4967-b577-4de888a52f61
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: 0rznIIbb4itlvc3HvA0caQKrRZpPlzuylkONdQj9_QE
-      short-id: "c9f841e7"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: Enzonic-EU-Reality (free 100GB/mo)
-    type: vless
-    server: eu1.px.enzonic.com
-    port: 21400
-    uuid: 80627065-dff7-4c68-8704-436afe26c160
-    network: tcp
-    udp: true
-    tls: true
-    flow: xtls-rprx-vision
-    servername: www.microsoft.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: h-GjgBS3iMXu4EIXedXB2k3IW3xaLcciEKjq3Wg5_kQ
-      short-id: 9d1a9ad0863f50b6
-  - name: Enzonic-EU-HY2 (free 100GB/mo)
-    type: hysteria2
-    server: eu1.px.enzonic.com
-    port: 21401
-    password: 5H3rfo6opxUtxsuWmnB92VcC
-    up: 45 Mbps
-    down: 45 Mbps
-    obfs: salamander
-    obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
-    sni: eu1.px.enzonic.com
-    alpn:
-    - h3
-  - name: Enzonic-EU-Trojan (free 100GB/mo)
-    type: trojan
-    server: eu1.px.enzonic.com
-    port: 21402
-    password: 5H3rfo6opxUtxsuWmnB92VcC
-    udp: true
-    sni: eu1.px.enzonic.com
-    alpn:
-    - h2
-    - http/1.1
-  - name: Enzonic-EU-WS (free 100GB/mo)
-    type: vless
-    server: eu1.px.enzonic.com
-    port: 21404
-    uuid: 80627065-dff7-4c68-8704-436afe26c160
-    network: ws
-    udp: true
-    tls: true
-    servername: eu1.px.enzonic.com
-    alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    ws-opts:
-      path: /ws
-      headers:
-        Host: eu1.px.enzonic.com
-  - name: Enzonic-NA-Reality (free 100GB/mo)
-    type: vless
-    server: na1.px.enzonic.com
-    port: 21400
-    uuid: 80627065-dff7-4c68-8704-436afe26c160
-    network: tcp
-    udp: true
-    tls: true
-    flow: xtls-rprx-vision
-    servername: www.microsoft.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: bYnM9XbrRXFi6VTzVBHXywF-IxE68GmecriVGhh_VyY
-      short-id: aa1b230b99a5d079
-  - name: Enzonic-NA-HY2 (free 100GB/mo)
-    type: hysteria2
-    server: na1.px.enzonic.com
-    port: 21401
-    password: 5H3rfo6opxUtxsuWmnB92VcC
-    up: 45 Mbps
-    down: 45 Mbps
-    obfs: salamander
-    obfs-password: QnAi7LsZPUmK5b3awMQTUp2r
-    sni: na1.px.enzonic.com
-    alpn:
-    - h3
-  - name: Enzonic-NA-Trojan (free 100GB/mo)
-    type: trojan
-    server: na1.px.enzonic.com
-    port: 21402
-    password: 5H3rfo6opxUtxsuWmnB92VcC
-    udp: true
-    sni: na1.px.enzonic.com
-    alpn:
-    - h2
-    - http/1.1
-  - name: Enzonic-NA-WS (free 100GB/mo)
-    type: vless
-    server: na1.px.enzonic.com
-    port: 21404
-    uuid: 80627065-dff7-4c68-8704-436afe26c160
-    network: ws
-    udp: true
-    tls: true
-    servername: na1.px.enzonic.com
-    alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    ws-opts:
-      path: /ws
-      headers:
-        Host: na1.px.enzonic.com
-  - name: "Lisa-NY-Chain"
-    type: vless
-    server: 216.36.109.128
-    port: 443
-    uuid: ab94d104-e350-4daf-a348-18673ec60e97
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
-      short-id: "c0c37f5b"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: "Lisa-38.77.133.236"
-    type: vless
-    server: 38.77.133.236
-    port: 443
-    uuid: 51c0da67-cfab-41e8-a1f0-29d0cdd93fc7
-    tls: true
-    servername: aws.amazon.com
-    client-fingerprint: chrome
-    ip-version: ipv4
-    network: tcp
-    reality-opts:
-      public-key: zkVmz26OfTR2GoTT22XT7M_B3oAaBcM6FJU9R035-HE
-      short-id: "d7f8b884"
-      support-x25519mlkem768: true
-    flow: xtls-rprx-vision
-    udp: true
-  - name: "Lisa-38-HY2"
-    type: hysteria2
-    server: hy4.biger.top
-    port: 443
-    password: "rpxOqWbi9gD-9qjiVeA7Dp2R"
-    sni: hy4.biger.top
-    skip-cert-verify: false
-    up: "30 Mbps"
-    down: "100 Mbps"
-    udp: true
+- name: Lisa-216.36.109.128
+  type: vless
+  server: 216.36.109.128
+  port: 443
+  uuid: 6bd67dfd-67b7-4607-8252-a4e7e1e4fdf6
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  ip-version: ipv4
+  network: tcp
+  reality-opts:
+    public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
+    short-id: c0c37f5b
+    support-x25519mlkem768: true
+  flow: xtls-rprx-vision
+  udp: true
+- name: Lisa-216-HY2
+  type: hysteria2
+  server: hy2.biger.top
+  port: 443
+  password: 9052971f2e3331f60c92213a
+  sni: hy2.biger.top
+  skip-cert-verify: false
+  up: 30 Mbps
+  down: 100 Mbps
+  udp: true
+- name: Enzonic-EU-Reality (free 100GB/mo)
+  type: vless
+  server: eu1.px.enzonic.com
+  port: 21400
+  uuid: 80627065-dff7-4c68-8704-436afe26c160
+  network: tcp
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: h-GjgBS3iMXu4EIXedXB2k3IW3xaLcciEKjq3Wg5_kQ
+    short-id: 9d1a9ad0863f50b6
+- name: Enzonic-EU-HY2 (free 100GB/mo)
+  type: hysteria2
+  server: eu1.px.enzonic.com
+  port: 21401
+  password: 5H3rfo6opxUtxsuWmnB92VcC
+  up: 45 Mbps
+  down: 45 Mbps
+  obfs: salamander
+  obfs-password: HR2Dh9ApVDAaAUqv3LSGpSfG
+  sni: eu1.px.enzonic.com
+  alpn:
+  - h3
+- name: Enzonic-EU-Trojan (free 100GB/mo)
+  type: trojan
+  server: eu1.px.enzonic.com
+  port: 21402
+  password: 5H3rfo6opxUtxsuWmnB92VcC
+  udp: true
+  sni: eu1.px.enzonic.com
+  alpn:
+  - h2
+  - http/1.1
+- name: Enzonic-EU-WS (free 100GB/mo)
+  type: vless
+  server: eu1.px.enzonic.com
+  port: 21404
+  uuid: 80627065-dff7-4c68-8704-436afe26c160
+  network: ws
+  udp: true
+  tls: true
+  servername: eu1.px.enzonic.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: eu1.px.enzonic.com
+- name: Enzonic-NA-Reality (free 100GB/mo)
+  type: vless
+  server: na1.px.enzonic.com
+  port: 21400
+  uuid: 80627065-dff7-4c68-8704-436afe26c160
+  network: tcp
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: bYnM9XbrRXFi6VTzVBHXywF-IxE68GmecriVGhh_VyY
+    short-id: aa1b230b99a5d079
+- name: Enzonic-NA-HY2 (free 100GB/mo)
+  type: hysteria2
+  server: na1.px.enzonic.com
+  port: 21401
+  password: 5H3rfo6opxUtxsuWmnB92VcC
+  up: 45 Mbps
+  down: 45 Mbps
+  obfs: salamander
+  obfs-password: QnAi7LsZPUmK5b3awMQTUp2r
+  sni: na1.px.enzonic.com
+  alpn:
+  - h3
+- name: Enzonic-NA-Trojan (free 100GB/mo)
+  type: trojan
+  server: na1.px.enzonic.com
+  port: 21402
+  password: 5H3rfo6opxUtxsuWmnB92VcC
+  udp: true
+  sni: na1.px.enzonic.com
+  alpn:
+  - h2
+  - http/1.1
+- name: Enzonic-NA-WS (free 100GB/mo)
+  type: vless
+  server: na1.px.enzonic.com
+  port: 21404
+  uuid: 80627065-dff7-4c68-8704-436afe26c160
+  network: ws
+  udp: true
+  tls: true
+  servername: na1.px.enzonic.com
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: na1.px.enzonic.com
 proxy-groups:
-  - name: "Biger-Oreo"
-    type: select
-    proxies:
-      - "Lisa-Vultr-Chain"
-      - "Lisa-NY-Chain"
-      - "Lisa-38.77.133.236"
-      - "Lisa-38-HY2"
-      - "Lisa-216.36.109.128"
-      - "Lisa-216-HY2"
-      - "Vultr-149.28.65.41"
-      - "Vultr-149-HY2"
-      - "Vultr-Lisa-Chain"
-      - "Vultr-SG-149.28.143.252"
-      - "Vultr-KR-158.247.219.92"
-      - "Vultr-JP-45.76.97.73"
-      - "Enzonic-EU-Reality (free 100GB/mo)"
-      - "Enzonic-EU-HY2 (free 100GB/mo)"
-      - "Enzonic-EU-Trojan (free 100GB/mo)"
-      - "Enzonic-EU-WS (free 100GB/mo)"
-      - "Enzonic-NA-Reality (free 100GB/mo)"
-      - "Enzonic-NA-HY2 (free 100GB/mo)"
-      - "Enzonic-NA-Trojan (free 100GB/mo)"
-      - "Enzonic-NA-WS (free 100GB/mo)"
+- name: Biger-Oreo
+  type: select
+  proxies:
+  - Lisa-216.36.109.128
+  - Lisa-216-HY2
+  - Enzonic-EU-Reality (free 100GB/mo)
+  - Enzonic-EU-HY2 (free 100GB/mo)
+  - Enzonic-EU-Trojan (free 100GB/mo)
+  - Enzonic-EU-WS (free 100GB/mo)
+  - Enzonic-NA-Reality (free 100GB/mo)
+  - Enzonic-NA-HY2 (free 100GB/mo)
+  - Enzonic-NA-Trojan (free 100GB/mo)
+  - Enzonic-NA-WS (free 100GB/mo)
 rules:
-  - MATCH,Biger-Oreo
+- MATCH,Biger-Oreo
