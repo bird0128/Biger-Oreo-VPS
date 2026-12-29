@@ -269,11 +269,11 @@ proxies:
     udp: true
   - name: "Lisa-38-HY2"
     type: hysteria2
-    server: 38.77.133.236
+    server: hy4.biger.top
     port: 443
     password: "rpxOqWbi9gD-9qjiVeA7Dp2R"
-    sni: aws.amazon.com
-    skip-cert-verify: true
+    sni: hy4.biger.top
+    skip-cert-verify: false
     up: "30 Mbps"
     down: "100 Mbps"
     udp: true
