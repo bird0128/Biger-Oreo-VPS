@@ -235,11 +235,56 @@ proxies:
       path: /ws
       headers:
         Host: na1.px.enzonic.com
+  - name: "Lisa-NY-Chain"
+    type: vless
+    server: 216.36.109.128
+    port: 443
+    uuid: ab94d104-e350-4daf-a348-18673ec60e97
+    tls: true
+    servername: aws.amazon.com
+    client-fingerprint: chrome
+    ip-version: ipv4
+    network: tcp
+    reality-opts:
+      public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
+      short-id: "c0c37f5b"
+      support-x25519mlkem768: true
+    flow: xtls-rprx-vision
+    udp: true
+  - name: "Lisa-38.77.133.236"
+    type: vless
+    server: 38.77.133.236
+    port: 443
+    uuid: 51c0da67-cfab-41e8-a1f0-29d0cdd93fc7
+    tls: true
+    servername: aws.amazon.com
+    client-fingerprint: chrome
+    ip-version: ipv4
+    network: tcp
+    reality-opts:
+      public-key: zkVmz26OfTR2GoTT22XT7M_B3oAaBcM6FJU9R035-HE
+      short-id: "d7f8b884"
+      support-x25519mlkem768: true
+    flow: xtls-rprx-vision
+    udp: true
+  - name: "Lisa-38-HY2"
+    type: hysteria2
+    server: 38.77.133.236
+    port: 443
+    password: "rpxOqWbi9gD-9qjiVeA7Dp2R"
+    sni: aws.amazon.com
+    skip-cert-verify: true
+    up: "30 Mbps"
+    down: "100 Mbps"
+    udp: true
 proxy-groups:
   - name: "Biger-Oreo"
     type: select
     proxies:
       - "Lisa-Vultr-Chain"
+      - "Lisa-NY-Chain"
+      - "Lisa-38.77.133.236"
+      - "Lisa-38-HY2"
       - "Lisa-216.36.109.128"
       - "Lisa-216-HY2"
       - "Vultr-149.28.65.41"
