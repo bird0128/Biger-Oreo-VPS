@@ -161,13 +161,6 @@ proxies:
     path: /ws
     headers:
       Host: na1.px.enzonic.com
-- name: Rainproxy-LA-Direct
-  type: socks5
-  server: 198.88.212.148
-  port: 6533
-  username: PcQxzMKKuAjmdRRWWK
-  password: WyPoEbywVymGfiz5VEoS
-  udp: true
 proxy-groups:
 - name: Biger-Oreo
   type: select
@@ -184,6 +177,5 @@ proxy-groups:
   - Enzonic-NA-HY2 (free 100GB/mo)
   - Enzonic-NA-Trojan (free 100GB/mo)
   - Enzonic-NA-WS (free 100GB/mo)
-  - Rainproxy-LA-Direct
 rules:
 - MATCH,Biger-Oreo
