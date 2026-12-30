@@ -15,6 +15,22 @@ proxies:
     support-x25519mlkem768: true
   flow: xtls-rprx-vision
   udp: true
+- name: Lisa-Rainproxy-Chain
+  type: vless
+  server: 216.36.109.128
+  port: 8446
+  uuid: 075eade6-501b-4fd9-b1ee-4b58653cc152
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+  ip-version: ipv4
+  network: tcp
+  reality-opts:
+    public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
+    short-id: c0c37f5b
+    support-x25519mlkem768: true
+  flow: xtls-rprx-vision
+  udp: true
 - name: Lisa-216
   type: vless
   server: 216.36.109.128
@@ -145,22 +161,6 @@ proxies:
     path: /ws
     headers:
       Host: na1.px.enzonic.com
-- name: Lisa-Rainproxy-Chain
-  type: vless
-  server: 216.36.109.128
-  port: 8446
-  uuid: 075eade6-501b-4fd9-b1ee-4b58653cc152
-  tls: true
-  servername: aws.amazon.com
-  client-fingerprint: chrome
-  ip-version: ipv4
-  network: tcp
-  reality-opts:
-    public-key: pqCOE85QcaIjQxcpaIs-BcThyijmamJsQj2_-m-U5VQ
-    short-id: c0c37f5b
-    support-x25519mlkem768: true
-  flow: xtls-rprx-vision
-  udp: true
 - name: Rainproxy-LA-Direct
   type: socks5
   server: 198.88.212.148
@@ -173,6 +173,7 @@ proxy-groups:
   type: select
   proxies:
   - Lisa-IPRoyal-Chain
+  - Lisa-Rainproxy-Chain
   - Lisa-216
   - Lisa-216-HY2
   - Enzonic-EU-Reality (free 100GB/mo)
@@ -183,7 +184,6 @@ proxy-groups:
   - Enzonic-NA-HY2 (free 100GB/mo)
   - Enzonic-NA-Trojan (free 100GB/mo)
   - Enzonic-NA-WS (free 100GB/mo)
-  - Lisa-Rainproxy-Chain
   - Rainproxy-LA-Direct
 rules:
 - MATCH,Biger-Oreo
