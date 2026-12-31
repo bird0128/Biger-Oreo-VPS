@@ -1,8 +1,8 @@
 proxies:
-- name: Lisa-IPRoyal-Chain
+- name: Lisa-Rainproxy-Chain
   type: vless
   server: 216.36.109.128
-  port: 8445
+  port: 8446
   uuid: 075eade6-501b-4fd9-b1ee-4b58653cc152
   tls: true
   servername: aws.amazon.com
@@ -15,10 +15,10 @@ proxies:
     support-x25519mlkem768: true
   flow: xtls-rprx-vision
   udp: true
-- name: Lisa-Rainproxy-Chain
+- name: Lisa-IPRoyal-Chain
   type: vless
   server: 216.36.109.128
-  port: 8446
+  port: 8445
   uuid: 075eade6-501b-4fd9-b1ee-4b58653cc152
   tls: true
   servername: aws.amazon.com
@@ -165,8 +165,8 @@ proxy-groups:
 - name: Biger-Oreo
   type: select
   proxies:
-  - Lisa-IPRoyal-Chain
   - Lisa-Rainproxy-Chain
+  - Lisa-IPRoyal-Chain
   - Lisa-216
   - Lisa-216-HY2
   - Enzonic-EU-Reality (free 100GB/mo)
